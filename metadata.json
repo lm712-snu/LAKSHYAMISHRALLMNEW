@@ -1,0 +1,5 @@
+{
+  "name": "Copy of MediSaltAI: Medicinal Salt Knowledge Engine",
+  "description": "A LangGraph-orchestrated, RAG-enabled assistant that retrieves, verifies, and explains information about medicinal salts (chemical identity, therapeutic uses, dosing ranges, contraindications, formulations, stability, and references) with traceable sources and LLM-driven explanations.",
+  "requestFramePermissions": []
+}
